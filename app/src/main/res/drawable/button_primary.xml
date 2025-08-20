@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- State ketika button ditekan -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#37474F" />
+            <corners android:radius="8dp" />
+            <!-- Shadow effect ketika ditekan -->
+            <stroke
+                android:width="1dp"
+                android:color="#263238" />
+        </shape>
+    </item>
+
+    <!-- State ketika button disabled -->
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <solid android:color="#CCCCCC" />
+            <corners android:radius="8dp" />
+        </shape>
+    </item>
+
+    <!-- State normal/default dengan tema biru-abu -->
+    <item>
+        <shape android:shape="rectangle">
+            <!-- Gradient dengan warna biru-abu sesuai logo -->
+            <gradient
+                android:startColor="#546E7A"
+                android:endColor="#455A64"
+                android:angle="90" />
+            <corners android:radius="8dp" />
+
+            <!-- Aksen kuning tipis di border -->
+            <stroke
+                android:width="1dp"
+                android:color="#FFC107" />
+        </shape>
+    </item>
+
+</selector>

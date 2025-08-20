@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="?android:attr/selectableItemBackground">
+
+    <!-- Book Title and Author -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            android:id="@+id/tv_book_title_full"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Judul Buku"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:layout_marginBottom="4dp"
+            android:ellipsize="end"
+            android:maxLines="1" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" - "
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:layout_marginBottom="4dp"
+            android:ellipsize="end"
+            android:maxLines="1" />
+        <TextView
+            android:id="@+id/tv_book_author_full"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Pengarang"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#2C3E50"
+            android:layout_marginBottom="4dp"
+            android:ellipsize="end"
+            android:maxLines="1" />
+    </LinearLayout>
+
+    <!-- User Name -->
+    <TextView
+        android:id="@+id/tv_user_full"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nama Peminjam"
+        android:textSize="14sp"
+        android:textColor="#7F8C8D"
+        android:layout_marginBottom="8dp"
+        android:drawableStart="@drawable/ic_person"
+        android:drawablePadding="8dp"
+        android:gravity="center_vertical" />
+
+    <!-- Loan / Return Dates Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="4dp">
+
+        <!-- Loan Date -->
+        <TextView
+            android:id="@+id/tv_tanggal_pinjam_full"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Dipinjam: 20 Agt 2025"
+            android:textSize="12sp"
+            android:textColor="#95A5A6"
+            android:drawableStart="@drawable/ic_calendar"
+            android:drawablePadding="4dp"
+            android:gravity="center_vertical" />
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/tv_status_full"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dipinjam"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#F39C12"
+            android:background="@drawable/status_background"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp" />
+
+    </LinearLayout>
+
+    <!-- Due Date -->
+    <TextView
+        android:id="@+id/tv_tanggal_kembali_full"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Jatuh tempo: 03 Sep 2025"
+        android:textSize="12sp"
+        android:textColor="#95A5A6"
+        android:drawableStart="@drawable/ic_schedule"
+        android:drawablePadding="4dp"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="2dp" />
+
+    <!-- Actual Return Date -->
+    <TextView
+        android:id="@+id/tv_tanggal_dikembalikan_full"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dikembalikan: 05 Sep 2025"
+        android:textSize="12sp"
+        android:textColor="#95A5A6"
+        android:drawableStart="@drawable/ic_done"
+        android:drawablePadding="4dp"
+        android:gravity="center_vertical"
+        android:visibility="gone" />
+
+    <!-- Note -->
+    <TextView
+        android:id="@+id/tv_note_full"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Catatan tambahan"
+        android:textSize="12sp"
+        android:textColor="#7F8C8D"
+        android:layout_marginTop="6dp"
+        android:drawableStart="@drawable/ic_note"
+        android:drawablePadding="4dp"
+        android:gravity="center_vertical"
+        android:visibility="gone" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:background="#E8E8E8" />
+
+</LinearLayout>

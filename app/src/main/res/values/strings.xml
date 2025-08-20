@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">221184 Ariatna shri leri arruan</string>
+    <string name="title_activity_dashboard">DashboardActivity</string>
+    <string name="title_home">Beranda</string>
+    <string name="title_book">Buku</string>
+    <string name="title_profile">Profil</string>
+</resources>
